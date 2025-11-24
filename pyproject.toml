@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "polymarket_mcp"
+name = "iflow-mcp_polymarket-mcp"
 version = "0.1.0"
 description = "MCP Server for PolyMarket API"
 requires-python = ">=3.10"
@@ -16,3 +16,6 @@ dependencies = [
 
 [project.scripts]
 polymarket-mcp = "polymarket_mcp:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/polymarket_mcp"]

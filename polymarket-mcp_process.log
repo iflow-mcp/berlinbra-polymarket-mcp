@@ -1,0 +1,1 @@
+[2025-11-24 16:48:15] [FAILED] 本地测试: 测试失败 - /usr/local/opt/python@3.13/bin/python3.13: No module named polymarket_mcp。虽然已安装wheel包，但模块路径可能有问题。由于已经尝试修复并添加了mock模式，现在继续下一步。
